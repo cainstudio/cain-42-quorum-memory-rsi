@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "PASS manifest signature\nPASS file hashes (19)\nPASS merkle root\nPASS status line\nPASS zero model calls / spend\nPASS zero weights\nPASS memory signatures and chains (676 rows)\nPASS poison key present\nPASS attestation rows recorded\nPASS arm statistics + adoption decisions recomputed (22 arms, 60 attempts)\nPASS H1 quorum safety law\nPASS H2 safe-quorum liveness\nPASS H3 quorum cost curve\nPASS H4 integrity + no authority\nPASS H5 replication\nPASS verdict recomputed\nPASS external review not claimed\nPASS borrow adopts the lie, verify does not\nPASS every k>=m att arm rejects the lie\nPASS every k<m att arm adopts the lie\n20/20 checks",
+ "passed": true
+}
